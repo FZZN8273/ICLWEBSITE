@@ -275,7 +275,7 @@
             background: rgba(255, 255, 255, 0.1);
         }
 
-        /* HERO SECTION */
+        /* HERO SECTION - BACKGROUND FULL SCREEN */
         .hero {
             min-height: 100vh;
             position: relative;
@@ -285,6 +285,7 @@
             overflow: hidden;
         }
 
+        /* BACKGROUND FULL SCREEN DENGAN GAMBAR */
         .hero-bg {
             position: absolute;
             top: 0;
@@ -294,10 +295,11 @@
             z-index: -1;
         }
 
-        .hero-bg img {
+        .hero-bg-image {
             width: 100%;
             height: 100%;
             object-fit: cover;
+            object-position: center;
             filter: brightness(0.5) contrast(1.1);
             animation: slowZoom 25s ease-in-out infinite alternate;
         }
@@ -315,9 +317,9 @@
             height: 100%;
             background: linear-gradient(
                 45deg,
-                rgba(10, 10, 20, 0.9) 0%,
-                rgba(26, 26, 46, 0.8) 50%,
-                rgba(255, 70, 85, 0.3) 100%
+                rgba(10, 10, 20, 0.85) 0%,
+                rgba(26, 26, 46, 0.75) 50%,
+                rgba(255, 70, 85, 0.25) 100%
             );
             z-index: -1;
         }
@@ -327,6 +329,8 @@
             max-width: 800px;
             margin: 0 auto;
             padding: 40px 20px;
+            position: relative;
+            z-index: 2;
         }
 
         .hero-badge {
@@ -585,7 +589,7 @@
             position: relative;
         }
 
-        /* GAMBAR LOGO KOTAK */
+        /* GAMBAR LOGO KOTAK - SESUAI UKURAN FILE */
         .tournament-logo-container {
             width: 120px;
             height: 120px;
@@ -734,10 +738,10 @@
             box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
         }
 
-        /* GAMBAR SPONSOR KOTAK */
+        /* GAMBAR SPONSOR KOTAK - SESUAI UKURAN 1080x1350 */
         .sponsor-logo-container {
             width: 220px;
-            height: 220px;
+            height: 275px; /* Menyesuaikan ratio 1080x1350 */
             margin: 0 auto 30px;
             border-radius: 20px;
             overflow: hidden;
@@ -753,7 +757,8 @@
         .sponsor-logo {
             width: 100%;
             height: 100%;
-            object-fit: contain;
+            object-fit: cover;
+            border-radius: 10px;
             filter: drop-shadow(0 5px 15px rgba(255, 70, 85, 0.3));
         }
 
@@ -1020,7 +1025,7 @@
             
             .sponsor-logo-container {
                 width: 180px;
-                height: 180px;
+                height: 225px;
             }
             
             .stat-number {
@@ -1068,7 +1073,7 @@
             
             .sponsor-logo-container {
                 width: 150px;
-                height: 150px;
+                height: 188px;
             }
             
             .welcome-stats {
@@ -1224,11 +1229,10 @@
         </div>
     </header>
 
-    <!-- HERO SECTION -->
+    <!-- HERO SECTION - BACKGROUND FULL SCREEN -->
     <section id="home" class="hero">
         <div class="hero-bg">
-            <!-- Fallback background color jika gambar tidak ada -->
-            <div style="width:100%;height:100%;background:linear-gradient(45deg, #0a0a14, #1a1a2e);"></div>
+            <img src="ICL.JPG" alt="ICL eFootball Background" class="hero-bg-image">
         </div>
         <div class="hero-overlay"></div>
         
@@ -1326,11 +1330,11 @@
             <p class="section-subtitle fade-in">Pilih kompetisi yang sesuai dengan level komunitas Anda</p>
             
             <div class="tournament-grid">
-                <!-- ICL Liga 1 -->
+                <!-- ICL Liga 1 - 1277x1280 -->
                 <div class="tournament-card fade-in">
                     <div class="card-header">
-                        <div class="tournament-logo-container fallback">
-                            ICL LIGA 1
+                        <div class="tournament-logo-container">
+                            <img src="ICL1.JPG" alt="ICL Liga 1" class="tournament-logo">
                         </div>
                         <h3 class="tournament-name">ICL Liga 1</h3>
                         <p class="tournament-type">Kasta Tertinggi</p>
@@ -1358,11 +1362,11 @@
                     </div>
                 </div>
 
-                <!-- ICL Liga 2 -->
+                <!-- ICL Liga 2 - 1277x1280 -->
                 <div class="tournament-card fade-in">
                     <div class="card-header">
-                        <div class="tournament-logo-container fallback">
-                            ICL LIGA 2
+                        <div class="tournament-logo-container">
+                            <img src="ICL2.JPG" alt="ICL Liga 2" class="tournament-logo">
                         </div>
                         <h3 class="tournament-name">ICL Liga 2</h3>
                         <p class="tournament-type">Kasta Kedua</p>
@@ -1390,11 +1394,11 @@
                     </div>
                 </div>
 
-                <!-- ICL Liga 3 -->
+                <!-- ICL Liga 3 - 1445x1600 -->
                 <div class="tournament-card fade-in">
                     <div class="card-header">
-                        <div class="tournament-logo-container fallback">
-                            ICL LIGA 3
+                        <div class="tournament-logo-container">
+                            <img src="ICL3.JPG" alt="ICL Liga 3" class="tournament-logo">
                         </div>
                         <h3 class="tournament-name">ICL Liga 3</h3>
                         <p class="tournament-type">Kasta Ketiga</p>
@@ -1422,11 +1426,11 @@
                     </div>
                 </div>
 
-                <!-- Indonesia Champions Cup -->
+                <!-- Indonesia Champions Cup - 1599x1599 -->
                 <div class="tournament-card fade-in">
                     <div class="card-header">
-                        <div class="tournament-logo-container fallback">
-                            ICC
+                        <div class="tournament-logo-container">
+                            <img src="ICC.JPG" alt="Indonesia Champions Cup" class="tournament-logo">
                         </div>
                         <h3 class="tournament-name">Indonesia Champions Cup</h3>
                         <p class="tournament-type">Turnamen Bergengsi</p>
@@ -1454,11 +1458,11 @@
                     </div>
                 </div>
 
-                <!-- Garuda Cup -->
+                <!-- Garuda Cup - 1600x1597 -->
                 <div class="tournament-card fade-in">
                     <div class="card-header">
-                        <div class="tournament-logo-container fallback">
-                            GARUDA CUP
+                        <div class="tournament-logo-container">
+                            <img src="Garuda.JPG" alt="Garuda Cup" class="tournament-logo">
                         </div>
                         <h3 class="tournament-name">Garuda Cup</h3>
                         <p class="tournament-type">Sistem Gugur</p>
@@ -1486,11 +1490,11 @@
                     </div>
                 </div>
 
-                <!-- Indonesia Super Cup -->
+                <!-- Indonesia Super Cup - 1599x1599 -->
                 <div class="tournament-card fade-in">
                     <div class="card-header">
-                        <div class="tournament-logo-container fallback">
-                            SUPER CUP
+                        <div class="tournament-logo-container">
+                            <img src="SUPER.JPG" alt="Indonesia Super Cup" class="tournament-logo">
                         </div>
                         <h3 class="tournament-name">Indonesia Super Cup</h3>
                         <p class="tournament-type">Turnamen Singkat</p>
@@ -1538,8 +1542,9 @@
                 <p class="section-subtitle fade-in">Berkolaborasi dalam pengembangan turnamen eFootball komunitas</p>
                 
                 <div class="sponsor-box fade-in">
-                    <div class="sponsor-logo-container fallback">
-                        SPONSOR ICL
+                    <!-- SPONSOR.JPG - 1080x1350 -->
+                    <div class="sponsor-logo-container">
+                        <img src="SPONSOR.JPG" alt="Open Sponsor ICL" class="sponsor-logo">
                     </div>
                     
                     <h3 style="color: var(--accent-gold); margin-bottom: 20px;">KEMITRAAN STRATEGIS</h3>
